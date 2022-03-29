@@ -1,4 +1,4 @@
-# Wiki for ii1302_4's software for the product PolluSense
+# Wiki for ii1302_4's product, PolluSense
 
  - **[Project Planing](https://github.com/jakobgotberg/ii1302_4/wiki/1-Project-Planing)**: Iterations, responsibilities, etc. (Project leader)
  - **[Our vision](https://github.com/jakobgotberg/ii1302_4/wiki/2-Vision)**: Vision-document. (Stakeholder representative/ product owner)
